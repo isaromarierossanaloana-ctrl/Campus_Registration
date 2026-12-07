@@ -1,0 +1,30 @@
+Campus Print Centre - Application Credentials & Requirements
+=============================================================
+
+1. Preconfigured User Accounts (MySQL: campus_print_db.users)
+--------------------------------------------------------------
+Staff Requester Account:
+  Role:     staff_requester
+  FullName: Alice Mukamana
+  Username: staff1
+  Password: Staff@123
+
+Print Operator Account:
+  Role:     print_operator
+  FullName: Jean Paul Ndayisaba
+  Username: operator1
+  Password: Operator@123
+
+2. Hosted API & Database Configuration
+--------------------------------------
+  Hosted API Base URL: https://prominority-ronny-contrasty.ngrok-free.dev/campus_print_api
+  Database Name:       campus_print_db
+  Database Schema:     database/campus_print_db.sql
+  PHP API Source:      backend_php/ (deployed at C:\xampp\htdocs\campus_print_api)
+
+3. Android App Build & Requirements
+-----------------------------------
+  Application ID:      com.example.campusregistration
+  Min SDK:             24 (Android 7.0)
+  Target / Compile:    35
+  Installable APK:     app/build/outputs/apk/debug/app-debug.apk
